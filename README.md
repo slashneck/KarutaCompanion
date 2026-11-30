@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Karuta Companion" width="100%">
+  <img src="docs/banner-v2.png" alt="Karuta Companion" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/slashneck/KarutaCompanion/releases/latest"><img src="https://img.shields.io/github/v/release/slashneck/KarutaCompanion?style=flat-square&label=release&color=8b5cf6&labelColor=161018" alt="Latest release"></a>
-  <a href="https://github.com/slashneck/KarutaCompanion/releases"><img src="https://img.shields.io/github/downloads/slashneck/KarutaCompanion/total?style=flat-square&color=8b5cf6&labelColor=161018" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/status-early%20access-8b5cf6?style=flat-square&labelColor=161018" alt="Early access">
-  <img src="https://img.shields.io/badge/Windows-10%20%26%2011-f4f2fa?style=flat-square&labelColor=161018" alt="Windows 10 and 11">
+  <a href="https://github.com/slashneck/KarutaCompanion/releases/latest"><img src="https://img.shields.io/github/v/release/slashneck/KarutaCompanion?style=flat-square&label=release&color=ff5c40&labelColor=0e0d10" alt="Latest release"></a>
+  <a href="https://github.com/slashneck/KarutaCompanion/releases"><img src="https://img.shields.io/github/downloads/slashneck/KarutaCompanion/total?style=flat-square&color=ff5c40&labelColor=0e0d10" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/status-early%20access-ff5c40?style=flat-square&labelColor=0e0d10" alt="Early access">
+  <img src="https://img.shields.io/badge/Windows-10%20%26%2011-f4f0ea?style=flat-square&labelColor=0e0d10" alt="Windows 10 and 11">
 </p>
 
 <p align="center">
@@ -35,23 +35,25 @@ Your collection and settings live in `%AppData%\com.karutacompanion.app`, separa
 
 ## Features
 
-- Collection view: import your `k!sheet` and see every card with its artwork, frame, quality and text.
-- Artwork: card art and frames are downloaded from Karuta's image server when needed and cached on your PC.
-- Frame tester (early access): try any Karuta frame on your own cards.
-- Burn pile: tag the cards you want to burn and keep them in one list.
-- Wishlist: paste your `k!wl` pages (or a screenshot of them) to see which ones you own, plus your most wished cards.
-- Shop: list cards for trade, set prices, and copy a finished ad to post in Discord.
-- Command list: buttons that copy the right `k!` command so you can paste it in Discord.
+- **Collection:** import your `k!sheet` and see every card with its artwork, frame, condition and print. Search with Karuta's own filters (`tag=burn wl>50`) and copy the matching `k!c` command.
+- **Card details:** everything about a card, the album it sits in, and the Karuta commands for it, one click away.
+- **Albums:** lay out album pages with drag and drop and your own backgrounds, then follow the steps to build the album in Karuta. Save a page or the whole album as a picture.
+- **Shop:** price your cards, items and frames, and copy a ready-made trade ad that fits in a Discord message.
+- **Wishlist:** see the cards other players want most, and bring over your own `k!wl`.
+- **Workers, items and timers:** your job board, work log, healing workers, bits, and every cooldown at a glance.
+- **Frame tester** (early access): try any Karuta frame on your own cards.
+- **Shared card data:** wishlist counts and card pictures stay up to date for everyone who uses the app.
 
 ## Safety
 
-This is a helper app, not a bot. You still do everything in Discord yourself.
+This is a helper app. You still play everything in Discord yourself.
 
-- It doesn't connect to Discord, log in, or ask for your account or token.
-- It doesn't play, drop, grab, trade or send messages for you.
-- It doesn't automate anything or touch Karuta's economy. All it does is read the spreadsheet you give it and keep a list of commands for you to paste.
+- The app never plays, drops, grabs, trades or sends messages for you, and it doesn't touch Karuta's economy.
+- Signing in with Discord is optional. It's only used to link you to the read-only Karuta Companion bot, and the app only learns your Discord name and id. It never asks for your password or token.
+- The bot only reads Karuta's replies about you (grabs, cards you show with `k!view`) and never posts in channels or runs Karuta commands.
+- The shared card data only holds public game facts (character wishlist counts and Karuta's own picture links), never your cards, codes or name.
 
-The card images in the app are recreations, not the actual images Karuta shows, so frames, dyes, wear and text can look a bit different. Use `k!view` in Discord to see the real card.
+The cards in the app are redrawn from Karuta's artwork and frames, so wear, dyes and text can look a bit different from Karuta's own image. Use `k!view` in Discord to see the real card.
 
 ## Updates
 
@@ -59,4 +61,4 @@ The app checks this repo for new versions, downloads them in the background and 
 
 ---
 
-<sub>Not affiliated with or endorsed by Karuta or Discord. Character art belongs to its owners and is only shown on your own PC. This repo only hosts the Windows download and updates; Karuta Companion itself is closed source, all rights reserved. See [LICENSE](LICENSE).</sub>
+<sub>Not affiliated with or endorsed by Karuta or Discord. Character art belongs to its owners. This repo only hosts the Windows download and updates; Karuta Companion itself is closed source, all rights reserved. See [LICENSE](LICENSE).</sub>

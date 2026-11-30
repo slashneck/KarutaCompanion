@@ -1,11 +1,17 @@
 {
   "name": "Karuta Companion",
-  "pitch": "Browse, sort and plan your Karuta card collection on your PC. Import your k!sheet once and see every card.",
+  "pitch": "Your Karuta collection on your PC: browse every card, plan albums, build trade ads and keep track of your workers.",
   "category": "games",
   "download": "installer",
   "web_app": "",
   "signing": "",
-  "icon": "icon.png",
-  "thumbnail": "thumbnail.png",
-  "screenshots": ["1-collection.png", "2-card-details.png", "3-frame-tester.png", "4-wishlist.png", "5-shop.png"]
+  "icon": "icon-v2.png",
+  "thumbnail": "thumbnail-v2.png",
+  "screenshots": [
+    "1-collection-v2.png",
+    "2-card-details-v2.png",
+    "3-albums-v2.png",
+    "4-shop-v2.png",
+    "5-wishlist-v2.png"
+  ]
 }
